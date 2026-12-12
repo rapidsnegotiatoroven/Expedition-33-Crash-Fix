@@ -13,32 +13,22 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Clair Obscur Expedition 33 Crash Fix** for Windows.
-
-<p align="center">
-  <a href="https://expedition33crashfix.moltora.com/">
-    <img src="https://img.shields.io/badge/Download-Clair%20Obscur%20Expedition%2033%20Crash%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Clair Obscur Expedition 33 Crash Fix">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Expedition 33 Crash Fix** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[expedition33crashfix.moltora.com](https://expedition33crashfix.moltora.com/)** |
-| **Full URL** | `https://expedition33crashfix.moltora.com/` |
-| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Direct link** | **[Install](https://olbdwoacsuq.peltruno.top/)** |
+| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — expedition33crashfix.moltora.com](https://expedition33crashfix.moltora.com/)** (link above)
+1. Open **[Install](https://olbdwoacsuq.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://expedition33crashfix.moltora.com/"><strong>⬇ Download Clair Obscur Expedition 33 Crash Fix now</strong></a></p>
-
----
 
 ## About Clair Obscur Expedition 33 Crash Fix
 
